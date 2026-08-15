@@ -1,0 +1,238 @@
+{
+  "tenants": [
+    {
+      "id": "tenant_northwind",
+      "name": "Northwind Studio",
+      "slug": "northwind-studio",
+      "initials": "NS",
+      "region": "EU West",
+      "status": "active",
+      "plan": "Enterprise",
+      "owner": "Nora Singh",
+      "ownerEmail": "nora@northwind.example",
+      "members": 186,
+      "seatLimit": 220,
+      "apiUsage": 742000,
+      "apiLimit": 1000000,
+      "storageGb": 384,
+      "storageLimitGb": 500,
+      "monthlyRevenue": 12400,
+      "renewalDays": 42,
+      "lastActiveMinutesAgo": 3,
+      "flags": {
+        "ai_assistant": true,
+        "advanced_exports": true,
+        "audit_streaming": true,
+        "custom_roles": true
+      },
+      "audit": [
+        {
+          "minutesAgo": 55,
+          "actor": "Nora Singh",
+          "action": "Member invited",
+          "detail": "Invited a finance administrator to the workspace."
+        },
+        {
+          "minutesAgo": 620,
+          "actor": "System",
+          "action": "Usage threshold reached",
+          "detail": "API usage crossed 70 percent of the monthly allowance."
+        },
+        {
+          "minutesAgo": 1840,
+          "actor": "Alex Morgan",
+          "action": "Custom roles enabled",
+          "detail": "Enabled custom organization permission bundles."
+        }
+      ]
+    },
+    {
+      "id": "tenant_luma",
+      "name": "Luma Health",
+      "slug": "luma-health",
+      "initials": "LH",
+      "region": "US East",
+      "status": "active",
+      "plan": "Growth",
+      "owner": "Mateo Reed",
+      "ownerEmail": "mateo@luma.example",
+      "members": 68,
+      "seatLimit": 80,
+      "apiUsage": 286000,
+      "apiLimit": 400000,
+      "storageGb": 126,
+      "storageLimitGb": 200,
+      "monthlyRevenue": 5400,
+      "renewalDays": 87,
+      "lastActiveMinutesAgo": 18,
+      "flags": {
+        "ai_assistant": true,
+        "advanced_exports": true,
+        "audit_streaming": false,
+        "custom_roles": false
+      },
+      "audit": [
+        {
+          "minutesAgo": 84,
+          "actor": "Mateo Reed",
+          "action": "Export created",
+          "detail": "Generated a monthly adoption report."
+        },
+        {
+          "minutesAgo": 1250,
+          "actor": "System",
+          "action": "Invoice paid",
+          "detail": "Subscription invoice was settled successfully."
+        }
+      ]
+    },
+    {
+      "id": "tenant_cedar",
+      "name": "Cedar & Co",
+      "slug": "cedar-co",
+      "initials": "CC",
+      "region": "EU Central",
+      "status": "trial",
+      "plan": "Starter",
+      "owner": "Emma Cole",
+      "ownerEmail": "emma@cedar.example",
+      "members": 9,
+      "seatLimit": 15,
+      "apiUsage": 18000,
+      "apiLimit": 50000,
+      "storageGb": 8,
+      "storageLimitGb": 25,
+      "monthlyRevenue": 0,
+      "renewalDays": 11,
+      "lastActiveMinutesAgo": 46,
+      "flags": {
+        "ai_assistant": true,
+        "advanced_exports": false,
+        "audit_streaming": false,
+        "custom_roles": false
+      },
+      "audit": [
+        {
+          "minutesAgo": 46,
+          "actor": "Emma Cole",
+          "action": "Onboarding completed",
+          "detail": "Finished the initial workspace checklist."
+        },
+        {
+          "minutesAgo": 4300,
+          "actor": "System",
+          "action": "Trial started",
+          "detail": "Created a fourteen-day Starter trial."
+        }
+      ]
+    },
+    {
+      "id": "tenant_aurora",
+      "name": "Aurora Logistics",
+      "slug": "aurora-logistics",
+      "initials": "AL",
+      "region": "AP Southeast",
+      "status": "restricted",
+      "plan": "Enterprise",
+      "owner": "Kai Tan",
+      "ownerEmail": "kai@aurora.example",
+      "members": 312,
+      "seatLimit": 350,
+      "apiUsage": 1280000,
+      "apiLimit": 1500000,
+      "storageGb": 890,
+      "storageLimitGb": 1000,
+      "monthlyRevenue": 18900,
+      "renewalDays": 16,
+      "lastActiveMinutesAgo": 720,
+      "flags": {
+        "ai_assistant": false,
+        "advanced_exports": true,
+        "audit_streaming": true,
+        "custom_roles": true
+      },
+      "audit": [
+        {
+          "minutesAgo": 710,
+          "actor": "Alex Morgan",
+          "action": "Tenant restricted",
+          "detail": "Restricted interactive access after a failed payment review."
+        },
+        {
+          "minutesAgo": 980,
+          "actor": "System",
+          "action": "Payment retry failed",
+          "detail": "The third automatic invoice retry did not complete."
+        }
+      ]
+    },
+    {
+      "id": "tenant_brightline",
+      "name": "Brightline Media",
+      "slug": "brightline-media",
+      "initials": "BM",
+      "region": "US West",
+      "status": "active",
+      "plan": "Growth",
+      "owner": "Sophia Bennett",
+      "ownerEmail": "sophia@brightline.example",
+      "members": 44,
+      "seatLimit": 60,
+      "apiUsage": 165000,
+      "apiLimit": 400000,
+      "storageGb": 98,
+      "storageLimitGb": 200,
+      "monthlyRevenue": 4700,
+      "renewalDays": 125,
+      "lastActiveMinutesAgo": 7,
+      "flags": {
+        "ai_assistant": true,
+        "advanced_exports": false,
+        "audit_streaming": false,
+        "custom_roles": true
+      },
+      "audit": [
+        {
+          "minutesAgo": 32,
+          "actor": "Sophia Bennett",
+          "action": "Role created",
+          "detail": "Created a limited campaign reviewer role."
+        }
+      ]
+    },
+    {
+      "id": "tenant_polaris",
+      "name": "Polaris Labs",
+      "slug": "polaris-labs",
+      "initials": "PL",
+      "region": "EU West",
+      "status": "trial",
+      "plan": "Growth",
+      "owner": "Jon Bell",
+      "ownerEmail": "jon@polaris.example",
+      "members": 23,
+      "seatLimit": 40,
+      "apiUsage": 74000,
+      "apiLimit": 400000,
+      "storageGb": 31,
+      "storageLimitGb": 200,
+      "monthlyRevenue": 0,
+      "renewalDays": 6,
+      "lastActiveMinutesAgo": 132,
+      "flags": {
+        "ai_assistant": true,
+        "advanced_exports": true,
+        "audit_streaming": false,
+        "custom_roles": false
+      },
+      "audit": [
+        {
+          "minutesAgo": 132,
+          "actor": "Jon Bell",
+          "action": "Data imported",
+          "detail": "Imported the initial customer workspace dataset."
+        }
+      ]
+    }
+  ]
+}
